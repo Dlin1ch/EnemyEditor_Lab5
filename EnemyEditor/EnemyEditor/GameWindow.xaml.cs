@@ -11,6 +11,7 @@ namespace EnemyEditor
 {
     public partial class GameWindow : Window
     {
+        // ==================== ПОЛЯ ====================
         private EnemyStorage storage;
         private Player player;
         private IEnemy? currentEnemy;
@@ -26,11 +27,18 @@ namespace EnemyEditor
         private string saveFilePath;
         private ISaveList<Player> playerSaver;
 
-        // ==================== СОБЫТИЯ ДЛЯ СФЕР ====================
-        public delegate void SphereEventHandler(object sender, SphereEventArgs e);
-        public event SphereEventHandler? AddSphereEvent;
-        public event SphereEventHandler? RemoveSphereEvent;
+        // ==================== СОБЫТИЯ ====================
 
+        // Делегаты и события для сфер
+        public delegate void SphereEventHandler(object sender, SphereEventArgs e);
+        public event SphereEventHandler? AddSphereEvent;    // Добавление сферы на сцену
+        public event SphereEventHandler? RemoveSphereEvent; // Удаление сферы со сцены
+
+        // Делегат и событие для появления/замены врага
+        public delegate void EnemySpawnEventHandler(object sender, EnemySpawnEventArgs e);
+        public event EnemySpawnEventHandler? EnemySpawned;
+
+        // ==================== КОНСТРУКТОР ====================
         public GameWindow()
         {
             InitializeComponent();
@@ -44,10 +52,11 @@ namespace EnemyEditor
 
             playerSaver = new JsonPlayerSaver();
 
-            // ПОДПИСКА НА СОБЫТИЯ СФЕР (в конструкторе окна)
+            // ПОДПИСКА НА СОБЫТИЯ (все обработчики подключаются в одном месте)
             AddSphereEvent += AddSphereToScene;
             RemoveSphereEvent += RemoveSphereFromScene;
             RemoveSphereEvent += LogSphereMessage;
+            EnemySpawned += OnEnemySpawned;
 
             try
             {
@@ -60,8 +69,8 @@ namespace EnemyEditor
                 return;
             }
 
-            SpawnNextEnemy();
-            UpdateUI();
+            SpawnNextEnemy(); // Создаем первого врага
+            UpdateUI();       // Обновляем интерфейс
 
             // Запускаем игровой таймер (30 FPS)
             gameTimer = new DispatcherTimer();
@@ -75,17 +84,19 @@ namespace EnemyEditor
             gameTimer?.Stop();
         }
 
+        // ==================== ИГРОВОЙ ЦИКЛ ====================
         private void GameTimer_Tick(object? sender, EventArgs e)
         {
-            double delta = 0.033;
+            double delta = 0.033; // Прошло секунд
 
-            player.Update(delta);
+            player.Update(delta); // Обновляем перезарядку и баффы
 
+            // Индикатор перезарядки
             if (player.CanClick()) CooldownBar.Value = 1;
             else CooldownBar.Value = 0;
 
-            UpdateSpheres(delta);
-            UpdateUI();
+            UpdateSpheres(delta); // Логика сфер
+            UpdateUI();           // Обновление текста (здоровье, золото и т.д.)
         }
 
         // ==================== ЛОГИКА СФЕР ====================
@@ -97,7 +108,7 @@ namespace EnemyEditor
             {
                 if (activeSpheres[i].updateLifetime(delta))
                 {
-                    // ВЫЗЫВАЕМ СОБЫТИЕ УДАЛЕНИЯ
+                    // ВЫЗЫВАЕМ СОБЫТИЕ УДАЛЕНИЯ (окно само уберет сферу с холста)
                     SphereEventArgs e = new SphereEventArgs(activeSpheres[i].getSprite());
                     e.msg = "Сфера исчезла!";
                     RemoveSphereEvent?.Invoke(this, e);
@@ -117,11 +128,13 @@ namespace EnemyEditor
 
         private void SpawnSphere()
         {
+            // Случайная позиция в пределах сцены
             double x = rng.NextDouble() * (GameScene.ActualWidth - 40) + 20;
             double y = rng.NextDouble() * (GameScene.ActualHeight - 40) + 20;
             double size = 30;
             double lifetime = 3.0;
 
+            // Создаем сферу (50% на золото, 50% на урон)
             CCollectable sphere;
             if (rng.NextDouble() < 0.5)
                 sphere = new CGoldGiver(new Point(x, y), size, lifetime, player.Lvl);
@@ -138,6 +151,7 @@ namespace EnemyEditor
         {
             Point mousePos = e.GetPosition(GameScene);
 
+            // Проверяем, попали ли в какую-нибудь сферу
             for (int i = activeSpheres.Count - 1; i >= 0; i--)
             {
                 if (activeSpheres[i].onClick(player, mousePos))
@@ -167,11 +181,44 @@ namespace EnemyEditor
 
             currentEnemy = storage.CreateEnemy(template, player.Lvl);
 
-            // ПОДПИСКА НА СОБЫТИЕ УРОНА
+            // ПОДПИСКА НА СОБЫТИЕ УРОНА (чтобы UI обновлялся при получении урона)
             if (currentEnemy is CEnemy cEnemy)
             {
                 cEnemy.OnDamaged += Enemy_OnDamaged;
             }
+
+            UpdateEnemyIcon(); // Загружаем иконку
+        }
+
+        private void EnemyButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (currentEnemy == null) return;
+            if (!player.CanClick()) return; // Проверка перезарядки
+
+            BigNumber damage = player.DealDamage();
+            currentEnemy.TakeDamage(damage); // Наносим урон (событие урона сработает автоматически)
+
+            player.ResetClick(); // Сбрасываем перезарядку
+
+            // Если враг убит
+            if (currentEnemy.IsDead())
+            {
+                player.AddGold(currentEnemy.Gold); // Начисляем золото
+
+                // ВЫЗЫВАЕМ СОБЫТИЕ ПОЯВЛЕНИЯ НОВОГО ВРАГА
+                CEnemyTemplate? template = storage.GetRandomTemplate();
+                if (template != null)
+                {
+                    IEnemy newEnemy = storage.CreateEnemy(template, player.Lvl);
+                    EnemySpawned?.Invoke(this, new EnemySpawnEventArgs(newEnemy));
+                }
+            }
+            UpdateUI();
+        }
+
+        private void UpdateEnemyIcon()
+        {
+            if (currentEnemy == null) return;
 
             string iconPath = System.IO.Path.Combine(iconsFolder, currentEnemy.IconName);
             if (!System.IO.File.Exists(iconPath))
@@ -190,25 +237,6 @@ namespace EnemyEditor
             {
                 EnemyImage.Source = null;
             }
-        }
-
-        private void EnemyButton_Click(object sender, RoutedEventArgs e)
-        {
-            if (currentEnemy == null) return;
-            if (!player.CanClick()) return;
-
-            BigNumber damage = player.DealDamage();
-            currentEnemy.TakeDamage(damage); // Событие урона сработает автоматически
-
-            player.ResetClick();
-
-            if (currentEnemy.IsDead())
-            {
-                player.AddGold(currentEnemy.Gold);
-                SpawnNextEnemy();
-            }
-
-            UpdateUI();
         }
 
         // ==================== ОБНОВЛЕНИЕ UI ====================
@@ -266,10 +294,10 @@ namespace EnemyEditor
 
         // ==================== ОБРАБОТЧИКИ СОБЫТИЙ ====================
 
-        // Урон противнику
+        // Урон противнику (обновляет полоску здоровья)
         private void Enemy_OnDamaged(object sender, EnemyEventArgs e)
         {
-            UpdateUI(); // Обновляем полоску здоровья через событие
+            UpdateUI();
         }
 
         // Добавление сферы на сцену
@@ -284,7 +312,7 @@ namespace EnemyEditor
             GameScene.Children.Remove(e.sprite);
         }
 
-        // Логирование (пока в MessageBox)
+        // Добавление сообщения в лог
         private void LogSphereMessage(object sender, SphereEventArgs e)
         {
             LogListBox.Items.Insert(0, e.msg);
@@ -292,6 +320,21 @@ namespace EnemyEditor
             {
                 LogListBox.Items.RemoveAt(20);
             }
+        }
+
+        // Обработчик появления нового врага (через событие)
+        private void OnEnemySpawned(object sender, EnemySpawnEventArgs e)
+        {
+            currentEnemy = e.NewEnemy;
+
+            // Подписываемся на урон нового врага
+            if (currentEnemy is CEnemy cEnemy)
+            {
+                cEnemy.OnDamaged += Enemy_OnDamaged;
+            }
+
+            UpdateEnemyIcon();
+            UpdateUI();
         }
     }
 }

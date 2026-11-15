@@ -20,3 +20,4 @@ C:\Users\User\source\repos\Dlin1ch\EnemyEditor_Lab5\EnemyEditor\EnemyEditor\obj\
 C:\Users\User\source\repos\Dlin1ch\EnemyEditor_Lab5\EnemyEditor\EnemyEditor\obj\Debug\net8.0-windows7.0\EnemyEditor.pdb
 C:\Users\User\source\repos\Dlin1ch\EnemyEditor_Lab5\EnemyEditor\EnemyEditor\obj\Debug\net8.0-windows7.0\EnemyEditor.genruntimeconfig.cache
 C:\Users\User\source\repos\Dlin1ch\EnemyEditor_Lab5\EnemyEditor\EnemyEditor\obj\Debug\net8.0-windows7.0\ref\EnemyEditor.dll
+C:\Users\User\source\repos\Dlin1ch\EnemyEditor_Lab5\EnemyEditor\EnemyEditor\obj\Debug\net8.0-windows7.0\EnemyEditor.sourcelink.json

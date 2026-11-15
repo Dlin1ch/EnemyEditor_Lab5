@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EnemyEditor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b47be915b5667002d2f1f64efa2a64ab9581f4f")]
 [assembly: System.Reflection.AssemblyProductAttribute("EnemyEditor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EnemyEditor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
