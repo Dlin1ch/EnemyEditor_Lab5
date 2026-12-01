@@ -1,0 +1,284 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\gamewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\gamewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\jsonplayersaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\jsonplayersaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\jsonenemysaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\jsonenemysaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\bignumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\bignumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\carmoredenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\carmoredenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\cnormalenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\cnormalenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\gamewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\gamewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\chealingenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\chealingenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\enemyspawneventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\enemyspawneventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\sphereeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\sphereeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\enemyeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\enemyeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\ccontrollereventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\ccontrollereventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|c:\\users\\user\\source\\repos\\dlin1ch\\enemyeditor_lab5\\enemyeditor\\enemyeditor\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64F42C8A-832A-68D3-1398-B19F4189167F}|EnemyEditor\\EnemyEditor.csproj|solutionrelative:enemyeditor\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JsonPlayerSaver.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\JsonPlayerSaver.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\JsonPlayerSaver.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\JsonPlayerSaver.cs",
+              "RelativeToolTip": "EnemyEditor\\JsonPlayerSaver.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:34:56.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BigNumber.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\BigNumber.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\BigNumber.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\BigNumber.cs",
+              "RelativeToolTip": "EnemyEditor\\BigNumber.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwMkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:33:15.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CHealingEnemy.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\CHealingEnemy.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\CHealingEnemy.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\CHealingEnemy.cs",
+              "RelativeToolTip": "EnemyEditor\\CHealingEnemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:28:18.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\GameWindow.xaml.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\GameWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\GameWindow.xaml.cs",
+              "RelativeToolTip": "EnemyEditor\\GameWindow.xaml.cs",
+              "ViewState": "AgIAAC8BAAAAAAAAAADwv1MBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T08:36:09.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\Player.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\Player.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\Player.cs",
+              "RelativeToolTip": "EnemyEditor\\Player.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAQwFQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T08:51:01.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JsonEnemySaver.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\JsonEnemySaver.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\JsonEnemySaver.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\JsonEnemySaver.cs",
+              "RelativeToolTip": "EnemyEditor\\JsonEnemySaver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:34:35.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CArmoredEnemy.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\CArmoredEnemy.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\CArmoredEnemy.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\CArmoredEnemy.cs",
+              "RelativeToolTip": "EnemyEditor\\CArmoredEnemy.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwCQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T08:37:36.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CNormalEnemy.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\CNormalEnemy.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\CNormalEnemy.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\CNormalEnemy.cs",
+              "RelativeToolTip": "EnemyEditor\\CNormalEnemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:30:16.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EnemySpawnEventArgs.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\EnemySpawnEventArgs.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\EnemySpawnEventArgs.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\EnemySpawnEventArgs.cs",
+              "RelativeToolTip": "EnemyEditor\\EnemySpawnEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T08:58:53.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GameWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\GameWindow.xaml",
+              "RelativeDocumentMoniker": "EnemyEditor\\GameWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\GameWindow.xaml",
+              "RelativeToolTip": "EnemyEditor\\GameWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-15T08:46:06.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\Enemy.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\Enemy.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\Enemy.cs",
+              "RelativeToolTip": "EnemyEditor\\Enemy.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T08:36:29.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SphereEventArgs.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\SphereEventArgs.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\SphereEventArgs.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\SphereEventArgs.cs",
+              "RelativeToolTip": "EnemyEditor\\SphereEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T08:40:42.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EnemyEventArgs.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\EnemyEventArgs.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\EnemyEventArgs.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\EnemyEventArgs.cs",
+              "RelativeToolTip": "EnemyEditor\\EnemyEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T08:34:30.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CControllerEventArgs.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\CControllerEventArgs.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\CControllerEventArgs.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\CControllerEventArgs.cs",
+              "RelativeToolTip": "EnemyEditor\\CControllerEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T08:07:39.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "EnemyEditor\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\MainWindow.xaml",
+              "RelativeToolTip": "EnemyEditor\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-15T07:53:34.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "EnemyEditor\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Dlin1ch\\EnemyEditor_Lab5\\EnemyEditor\\EnemyEditor\\MainWindow.xaml.cs",
+              "RelativeToolTip": "EnemyEditor\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T07:53:33.235Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

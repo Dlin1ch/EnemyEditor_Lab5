@@ -108,13 +108,15 @@ namespace EnemyEditor
             {
                 return EnemyFactory.CreateEnemy("CArmoredEnemy", template.Name, template.IconName, maxHP, gold, armoredTemplate.Armor);
             }
-            else if (template is CHealingEnemyTemplate)
+            else if (template is CHealingEnemyTemplate healingTemplate)
             {
-                return EnemyFactory.CreateEnemy("CNormalEnemy", template.Name, maxHP, gold);
+                // ИСПРАВЛЕНО: добавили template.IconName и healingTemplate.HealChance
+                return EnemyFactory.CreateEnemy("CHealingEnemy", template.Name, template.IconName, maxHP, gold, healingTemplate.HealChance);
             }
             else
             {
-                return EnemyFactory.CreateEnemy("CNormalEnemy", template.Name, maxHP, gold);
+                // ИСПРАВЛЕНО: добавили template.IconName
+                return EnemyFactory.CreateEnemy("CNormalEnemy", template.Name, template.IconName, maxHP, gold);
             }
         }
 

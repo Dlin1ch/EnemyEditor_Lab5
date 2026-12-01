@@ -69,6 +69,9 @@
                 <!-- ЛОГ СОБЫТИЙ -->
                 <Label Content="Лог событий:" FontWeight="Bold" Margin="0,15,0,0"/>
                 <ListBox x:Name="LogListBox" Height="120"/>
+
+                <Button x:Name="SaveGameButton" Content="Сохранить игру" Height="30" Margin="0,20,0,0" Click="SaveGameButton_Click"/>
+                <Button x:Name="LoadGameButton" Content="Загрузить игру" Height="30" Margin="0,5,0,0" Click="LoadGameButton_Click"/>
             </StackPanel>
         </ScrollViewer>
     </Grid>
